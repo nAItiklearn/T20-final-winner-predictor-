@@ -20,8 +20,13 @@ Accuracy:
 Example Prediction:
 India vs New Zealand → India (62% probability)
 
+<img width="507" height="285" alt="Screenshot 2026-03-08 175104" src="https://github.com/user-attachments/assets/f94dd202-c8d6-42c4-ad26-a9ba4db36ab2" />
+
+
 Technologies:
 Python
 Pandas
 Scikit-learn
-JSON data processing
+JSON data processing 
+
+
